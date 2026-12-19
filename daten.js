@@ -18,5 +18,15 @@ window.FOTOS = [
   "lat": 51.226707,
   "lng": 6.78336,
   "datei": "1797708165287.jpg"
+ },
+ {
+  "id": 1797709735479,
+  "titel": "Die Oberkasseler Brücke von 1898",
+  "jahr": "",
+  "text": "",
+  "quelle": "",
+  "lat": 51.231267,
+  "lng": 6.770935,
+  "datei": "1797709735479.jpg"
  }
 ];
