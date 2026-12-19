@@ -38,5 +38,15 @@ window.FOTOS = [
   "lat": 51.231614,
   "lng": 6.770278,
   "datei": "1797710116951.jpg"
+ },
+ {
+  "id": 1797710551593,
+  "titel": "Rheinterrasse",
+  "jahr": "",
+  "text": "Testtext",
+  "quelle": "",
+  "lat": 51.236131,
+  "lng": 6.771084,
+  "datei": ""
  }
 ];
