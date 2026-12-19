@@ -48,5 +48,15 @@ window.FOTOS = [
   "lat": 51.236131,
   "lng": 6.771084,
   "datei": ""
+ },
+ {
+  "id": 1797711147644,
+  "titel": "Münsterplatz",
+  "jahr": "1912",
+  "text": "Etwas kahl sieht er aus im März 1912, der Münsterplatz. 1903 hatte er seinen Namen erhalten. Pate stand hier, wie auch bei der links im Bild sichtbaren, gleichnamigen Straße, das schon 1755 nachweisbare Gasthaus \"Zur Stadt Münster'. Hier stand auch vordem die alte Dreifaltigkeitskirche, Mutterpfarre aller Derendorfer Kirchen, bis sie Ende des Jahrhunderts wegen Baufälligkeit abgerissen werden mußte. Rechts blicken wir in die Becherstraße.",
+  "quelle": "",
+  "lat": 51.24376,
+  "lng": 6.786974,
+  "datei": "1797711147644.jpg"
  }
 ];
