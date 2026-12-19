@@ -11,8 +11,8 @@ window.FOTOS = [
  },
  {
   "id": 1797708165287,
-  "titel": "IMG_2270",
-  "jahr": "",
+  "titel": "Die Shadowstrasse in der Vorweihnachtszeit 1992",
+  "jahr": "1992",
   "text": "",
   "quelle": "",
   "lat": 51.226707,
