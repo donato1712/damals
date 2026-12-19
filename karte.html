@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<title>Düsseldorf damals</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div id="map"></div>
+<div class="bar"><div class="title">Düsseldorf damals<small>Historische Fotos auf der Karte</small></div>
+<button id="bList">Liste</button><button id="bGps">Standort</button></div>
+<div class="hint" id="hint"></div><div class="sheet" id="sheet" role="dialog" aria-live="polite"></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="daten.js"></script>
+<script>
+const photos=(window.FOTOS||[]).filter(p=>p.lat!=null);
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const src=p=>'fotos/'+encodeURIComponent(p.datei);
+const map=L.map('map',{zoomControl:false}).setView([51.2250,6.7750],14);
+L.control.zoom({position:'bottomleft'}).addTo(map);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
+photos.forEach(p=>L.marker([p.lat,p.lng],{icon:L.divIcon({className:'',iconSize:[30,30],iconAnchor:[15,30],html:'<div class="pin"><i></i></div>'})}).addTo(map).on('click',()=>show(p.id)));
+if(photos.length)map.fitBounds(photos.map(p=>[p.lat,p.lng]),{padding:[60,60],maxZoom:16});
+else hint('Noch keine Fotos veröffentlicht.',4000);
+let mode='';
+function show(id){const p=photos.find(x=>x.id===id);if(!p)return;mode='';map.panTo([p.lat,p.lng]);
+ $('sheet').innerHTML=`<button class="x" id="bX" aria-label="Schließen">✕</button><img class="big" src="${src(p)}" alt="${esc(p.titel)}"><h2>${esc(p.titel)}</h2><div class="year">${esc(p.jahr)}</div><p>${esc(p.text)}</p>`;
+ $('sheet').classList.add('open');$('bX').onclick=close}
+function close(){$('sheet').classList.remove('open');mode=''}
+function hint(t,ms){const h=$('hint');h.textContent=t;h.style.display=t?'block':'none';if(ms)setTimeout(()=>h.style.display='none',ms)}
+$('bList').onclick=()=>{if(mode==='list'){close();return}
+ let h=`<button class="x" id="bX" aria-label="Schließen">✕</button><h2>Alle Fotos (${photos.length})</h2><ul class="list">`;
+ photos.forEach(p=>h+=`<li data-id="${p.id}"><img src="${src(p)}" alt=""><div><b>${esc(p.titel)}</b><br><span class="year">${esc(p.jahr)}</span></div></li>`);
+ $('sheet').innerHTML=h+'</ul>';$('sheet').classList.add('open');mode='list';$('bX').onclick=close;
+ document.querySelectorAll('.list li').forEach(li=>li.onclick=()=>show(+li.dataset.id))};
+let me=null;
+$('bGps').onclick=()=>{if(!navigator.geolocation){hint('Standort wird nicht unterstützt',2500);return}
+ $('bGps').classList.add('on');
+ navigator.geolocation.watchPosition(pos=>{const ll=[pos.coords.latitude,pos.coords.longitude];
+  if(!me){me=L.marker(ll,{icon:L.divIcon({className:'',html:'<div class="me"></div>',iconSize:[16,16]}),interactive:false}).addTo(map);map.setView(ll,17)}else me.setLatLng(ll)},
+  ()=>{hint('Standort nicht verfügbar. Bitte freigeben.',3000);$('bGps').classList.remove('on')},{enableHighAccuracy:true})};
+</script></body></html>
