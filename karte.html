@@ -7,6 +7,11 @@
 <link rel="stylesheet" href="style.css?v=2">
 <style>
 .sheet img.big{cursor:zoom-in}
+.admin .pin{background:var(--red)}
+.pin.info,.admin .pin.info{background:#14306b}
+.pin.info i{display:block;width:26px;height:26px;margin:0;border-radius:0;background:none;transform:rotate(45deg);color:#fff;text-align:center;font:italic 700 16px/26px Georgia,serif}
+.ic{flex:none;width:56px;height:42px;border-radius:3px;background:#14306b;color:#fff;display:flex;align-items:center;justify-content:center;font:italic 700 20px Georgia,serif}
+.quelle{color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:8px}
 #lb{position:fixed;inset:0;z-index:99999;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center}
 #lb.open{display:flex}
 #lb img{max-width:100%;max-height:100%;object-fit:contain}
@@ -24,22 +29,22 @@
 const photos=(window.FOTOS||[]).filter(p=>p.lat!=null);
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const src=p=>'fotos/'+encodeURIComponent(p.datei);
+const src=p=>p.datei?'fotos/'+encodeURIComponent(p.datei):'';
 const map=L.map('map',{zoomControl:false}).setView([51.2250,6.7750],14);
 L.control.zoom({position:'bottomleft'}).addTo(map);
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
-photos.forEach(p=>L.marker([p.lat,p.lng],{icon:L.divIcon({className:'',iconSize:[30,30],iconAnchor:[15,30],html:'<div class="pin"><i></i></div>'})}).addTo(map).on('click',()=>show(p.id)));
+photos.forEach(p=>L.marker([p.lat,p.lng],{icon:L.divIcon({className:'',iconSize:[30,30],iconAnchor:[15,30],html:p.datei?'<div class="pin"><i></i></div>':'<div class="pin info"><i>i</i></div>'})}).addTo(map).on('click',()=>show(p.id)));
 if(photos.length)map.fitBounds(photos.map(p=>[p.lat,p.lng]),{padding:[60,60],maxZoom:16});
 else hint('Noch keine Fotos veröffentlicht.',4000);
 let mode='';
 function show(id){const p=photos.find(x=>x.id===id);if(!p)return;mode='';map.panTo([p.lat,p.lng]);
- $('sheet').innerHTML=`<button class="x" id="bX" aria-label="Schließen">✕</button><img class="big" src="${src(p)}" alt="${esc(p.titel)}"><h2>${esc(p.titel)}</h2><div class="year">${esc(p.jahr)}</div><p>${esc(p.text)}</p>`;
+ $('sheet').innerHTML=`<button class="x" id="bX" aria-label="Schließen">✕</button>${p.datei?`<img class="big" src="${src(p)}" alt="${esc(p.titel)}">`:''}<h2>${esc(p.titel)}</h2><div class="year">${esc(p.jahr)}</div><p>${esc(p.text)}</p>${p.quelle?`<p class="quelle">Quelle: ${esc(p.quelle)}</p>`:''}`;
  $('sheet').classList.add('open');$('bX').onclick=close}
 function close(){$('sheet').classList.remove('open');mode=''}
 function hint(t,ms){const h=$('hint');h.textContent=t;h.style.display=t?'block':'none';if(ms)setTimeout(()=>h.style.display='none',ms)}
 $('bList').onclick=()=>{if(mode==='list'){close();return}
  let h=`<button class="x" id="bX" aria-label="Schließen">✕</button><h2>Alle Fotos (${photos.length})</h2><ul class="list">`;
- photos.forEach(p=>h+=`<li data-id="${p.id}"><img src="${src(p)}" alt=""><div><b>${esc(p.titel)}</b><br><span class="year">${esc(p.jahr)}</span></div></li>`);
+ photos.forEach(p=>h+=`<li data-id="${p.id}">${p.datei?`<img src="${src(p)}" alt="">`:'<span class="ic">i</span>'}<div><b>${esc(p.titel)}</b><br><span class="year">${esc(p.jahr)}</span></div></li>`);
  $('sheet').innerHTML=h+'</ul>';$('sheet').classList.add('open');mode='list';$('bX').onclick=close;
  document.querySelectorAll('.list li').forEach(li=>li.onclick=()=>show(+li.dataset.id))};
 let me=null;
