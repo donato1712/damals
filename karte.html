@@ -40,4 +40,9 @@ $('bGps').onclick=()=>{if(!navigator.geolocation){hint('Standort wird nicht unte
  navigator.geolocation.watchPosition(pos=>{const ll=[pos.coords.latitude,pos.coords.longitude];
   if(!me){me=L.marker(ll,{icon:L.divIcon({className:'',html:'<div class="me"></div>',iconSize:[16,16]}),interactive:false}).addTo(map);map.setView(ll,17)}else me.setLatLng(ll)},
   ()=>{hint('Standort nicht verfügbar. Bitte freigeben.',3000);$('bGps').classList.remove('on')},{enableHighAccuracy:true})};
+const lb=document.createElement('div');lb.id='lb';lb.innerHTML='<button aria-label="Schließen">✕</button><img alt="">';document.body.appendChild(lb);
+const lbImg=lb.querySelector('img');
+$('sheet').addEventListener('click',e=>{if(e.target.matches('img.big')){lbImg.src=e.target.src;lbImg.alt=e.target.alt;lb.classList.add('open')}});
+lb.onclick=()=>lb.classList.remove('open');
+addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open')});
 </script></body></html>
