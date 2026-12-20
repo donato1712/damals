@@ -135,8 +135,8 @@ window.FOTOS = [
   "jahr": "1915",
   "text": "Farbenfroh, verspielt und geschäftig: Die Schadowstrasse im Kriegsjahr 1915.",
   "quelle": "",
-  "lat": 51.226422,
-  "lng": 6.782738,
+  "lat": 51.225464,
+  "lng": 6.779903,
   "datei": "1797763727440.jpg"
  },
  {
