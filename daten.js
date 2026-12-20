@@ -58,5 +58,15 @@ window.FOTOS = [
   "lat": 51.24376,
   "lng": 6.786974,
   "datei": "1797711147644.jpg"
+ },
+ {
+  "id": 1797760355977,
+  "titel": "Rheinufer",
+  "jahr": "1908",
+  "text": "So stellt sich daß neue Rheinufer 1908 dar. Es wurde stellenweise bis zu dreißig Meter weit vorgeschoben mit breitem Werft, die Hochwasserschutzmauer als Promenade gestaltet, die immer wieder unterbrochen wird durch Veranden, wie hier an der Schulstraße, Kioske und Rampen. Im Hintergrund sieht man die Rheinbrücke, in der Mitte St. Lambertus und den Schloßturm, der erst ein Jahr später sein spitzes Dach bekommen soll. Rechts, das helle Eckhaus zwischen Zollstraße und Rheinort, beherbergte bis zu seiner Zerstörung 1943 das beliebte Tanzlokal 'Rheinschlößchen'.",
+  "quelle": "",
+  "lat": 51.224486,
+  "lng": 6.769246,
+  "datei": "1797760355977.jpg"
  }
 ];
