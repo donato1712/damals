@@ -138,5 +138,15 @@ window.FOTOS = [
   "lat": 51.226718,
   "lng": 6.772211,
   "datei": "1797763223298.jpg"
+ },
+ {
+  "id": 1797763435390,
+  "titel": "Düsseldorfer Ratschläger am Burgplatz",
+  "jahr": "1900",
+  "text": "Der Burgplatz von Nordwesten gesehen auf einer Ansichtskarte von April 1900. Die Radschläger, das Markenzeichen der Düsseldorfer Jugend, zeigen ihre Kunst. Legenden ranken sich um die Herkunft dieses Brauchs. Am wahrscheinlichsten ist die Vermutung, daß Luftballonverkäufer aus Neapel - sie zogen im 19. Jahrhundert vorwiegend in der Ritterstraße zu - diesen auch in Süditalien bekannten Sport, mitbrachten. Gut ein Jahrzehnt bevor dieses Foto entstand, erhob sich hier die Ruine des Schlosses, die erst um 1888 bis auf den Schloßturm niedergelegt wurde.",
+  "quelle": "",
+  "lat": 51.227347,
+  "lng": 6.771515,
+  "datei": "1797763435390.jpg"
  }
 ];
