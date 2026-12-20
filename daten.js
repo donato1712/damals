@@ -78,5 +78,15 @@ window.FOTOS = [
   "lat": 51.225423,
   "lng": 6.769843,
   "datei": "1797760971633.jpg"
+ },
+ {
+  "id": 1797761191481,
+  "titel": "Schloss Düsseldorf",
+  "jahr": "1888",
+  "text": "Das Düsseldorfer Schloß kurz vor Niederlegung der Ruine im Jahre 1888. Eine wenig bekannte Ansicht von der Ecke Mühlenstraße aus. In ihm waren bis zum Brand nicht nur die königliche Kunstakademie untergebracht, sondern es diente im nördlichen Flügel auch dem Rheinischen Provinziallandtag als Ständehaus. Der runde Schloßturm ist einziges noch vorhandenes Zeugnis der einstigen Schloßanlage und wurde Düsseldorfs Wahrzeichen. Im Hintergrund rechts, das ehemalige kurfürstliche Pagenhaus, niedergelegt um 1898.",
+  "quelle": "",
+  "lat": 51.226899,
+  "lng": 6.7718,
+  "datei": "1797761191481.jpg"
  }
 ];
