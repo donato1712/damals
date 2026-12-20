@@ -68,5 +68,15 @@ window.FOTOS = [
   "lat": 51.224486,
   "lng": 6.769246,
   "datei": "1797760355977.jpg"
+ },
+ {
+  "id": 1797760971633,
+  "titel": "Schiffsbrücke",
+  "jahr": "",
+  "text": "Seit 1839 verband die Schiffsbrücke Düsseldorf mit dem linksrheinischen Ufer. Rheinauf- oder\n-abwärts fahrende Schiffe machten sich durch Böllerschüsse im Rheinbogen bemerkbar, worauf das Mittelteil ausgeschwommen wurde, wie diese Aufnahme zeigt. Hier passiert der Dampfer 'Viktoria' der Köln-Düsseldorfer Schiffahrtsgesellschaft die Brücke. Erst mit der Errichtung der festen Oberkasse-ler Rheinbrücke 1898 hatte die Schiffsbrücke ihre Daseinsberechtigung verloren. Am gegenüberliegenden Ufer befindet sich links das Ausflugslokal 'Zur Wilhelmshöh' und rechts 'Zur schönen Aussicht'. Die Schuppen in der Mitte gehören zum alten Oberkasseler Bahnhof.",
+  "quelle": "",
+  "lat": 51.225423,
+  "lng": 6.769843,
+  "datei": "1797760971633.jpg"
  }
 ];
