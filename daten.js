@@ -118,5 +118,15 @@ window.FOTOS = [
   "lat": 51.226871,
   "lng": 6.77127,
   "datei": "1797762582939.jpg"
+ },
+ {
+  "id": 1797762998274,
+  "titel": "Düsseldorfer Räuber",
+  "jahr": "1910",
+  "text": "'Düsseldorfer Rabauken' müßten sie eigentlich wie in der Mundart heißen. Trotz Verbot treiben sie sich am unteren Rheinwerft herum und den Werftmeister zur Verzweiflung. Es sind die typischen Alt-stadtjungen, zu jedem Streich bereit. Und dazu bietet das neue Rheinwerft immer neue Anregungen. Besonders beliebt die gefährliche und daher besonders reizvolle Fahrt auf dem Bremserpodest der Waggons der Hafenbahn. Hier sehen wir sie um 1910 vor dem Pegeltürmchen.",
+  "quelle": "",
+  "lat": 51.225201,
+  "lng": 6.769756,
+  "datei": "1797762998274.jpg"
  }
 ];
