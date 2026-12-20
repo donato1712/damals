@@ -148,5 +148,15 @@ window.FOTOS = [
   "lat": 51.227347,
   "lng": 6.771515,
   "datei": "1797763435390.jpg"
+ },
+ {
+  "id": 1797763727440,
+  "titel": "Eingang zur Schadowstrasse",
+  "jahr": "1915",
+  "text": "Farbenfroh, verspielt und geschäftig: Die Schadowstrasse im Kriegsjahr 1915.",
+  "quelle": "",
+  "lat": 51.226422,
+  "lng": 6.782738,
+  "datei": "1797763727440.jpg"
  }
 ];
