@@ -88,5 +88,55 @@ window.FOTOS = [
   "lat": 51.226899,
   "lng": 6.7718,
   "datei": "1797761191481.jpg"
+ },
+ {
+  "id": 1797761465923,
+  "titel": "IMG_2290",
+  "jahr": "",
+  "text": "",
+  "quelle": "",
+  "lat": null,
+  "lng": null,
+  "datei": "1797761465923.jpg"
+ },
+ {
+  "id": 1797761465893,
+  "titel": "IMG_2293",
+  "jahr": "",
+  "text": "",
+  "quelle": "",
+  "lat": null,
+  "lng": null,
+  "datei": "1797761465893.jpg"
+ },
+ {
+  "id": 1797761466224,
+  "titel": "IMG_2292",
+  "jahr": "",
+  "text": "",
+  "quelle": "",
+  "lat": null,
+  "lng": null,
+  "datei": "1797761466224.jpg"
+ },
+ {
+  "id": 1797761466575,
+  "titel": "IMG_2291",
+  "jahr": "",
+  "text": "",
+  "quelle": "",
+  "lat": null,
+  "lng": null,
+  "datei": "1797761466575.jpg"
+ },
+ {
+  "id": 1797761466408,
+  "titel": "IMG_2277",
+  "jahr": "",
+  "text": "",
+  "quelle": "",
+  "lat": null,
+  "lng": null,
+  "datei": "1797761466408.jpg"
  }
 ];
