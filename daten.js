@@ -98,5 +98,15 @@ window.FOTOS = [
   "lat": 51.226898,
   "lng": 6.7719,
   "datei": "1797761466408.jpg"
+ },
+ {
+  "id": 1797762336272,
+  "titel": "Ratinger Tor",
+  "jahr": "1910",
+  "text": "Das Ratinger Tor am Westende der heutigen Heinrich-Heine-Allee um 1910. Entworfen hatte es 1811 Adolph von Vagedes in Form zweier dorischer Tempel anstelle des 1806 niedergelegten alten Tores an der Ratinger Straße in Höhe der Mühlengasse. In den fünfziger Jahren dieses Jahrhunderts geriet es in den Mittelpunkt von Diskussionen heimattreuer Bürger, als Stadtplaner Professor Tamms den südlichen Flügel als Dienstwohnung nahm und in den Giebel ein halbrundes Fenster brechen ließ und sich so den Zorn der Denkmalschützer zuzog.",
+  "quelle": "",
+  "lat": 51.229585,
+  "lng": 6.776929,
+  "datei": "1797762336272.jpg"
  }
 ];
