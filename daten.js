@@ -168,5 +168,15 @@ window.FOTOS = [
   "lat": null,
   "lng": null,
   "datei": "1797764051435.jpg"
+ },
+ {
+  "id": 1797764176879,
+  "titel": "Schiffsbrücke",
+  "jahr": "1897",
+  "text": "Pferdefuhrwerk auf der Schiffsbrücke, im Hintergrund die Altstadt, 1897.\n\nDie Kapazitäten der 1699 errichteten \"Fliegenden Brücke\" waren Mitte des 19. Jahrhunderts erschöpft; eine feste Brücke kam aus technischen Gründen noch nicht in Frage und so löste eine \"Schiffsbrücke\" die bisherige Verbindung ab. Der Fahrweg bzw. Übergang ruhte auf mehreren Dutzend Schwimmkörpern, die an kleine Schiffe erinnerten. Bei Bedarf - etwa wenn ein Schiff die Stadt passieren wollte - wurde der Verkehr gestoppt, die Brücke geöffnet und nach der Passage wieder geschlossen.",
+  "quelle": "",
+  "lat": 51.226179,
+  "lng": 6.764998,
+  "datei": "1797764176879.jpg"
  }
 ];
