@@ -40,16 +40,6 @@ window.FOTOS = [
   "datei": "1797710116951.jpg"
  },
  {
-  "id": 1797710551593,
-  "titel": "Rheinterrasse",
-  "jahr": "",
-  "text": "Testtext",
-  "quelle": "",
-  "lat": 51.236131,
-  "lng": 6.771084,
-  "datei": ""
- },
- {
   "id": 1797711147644,
   "titel": "Münsterplatz",
   "jahr": "1912",
