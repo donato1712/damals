@@ -108,5 +108,15 @@ window.FOTOS = [
   "lat": 51.229585,
   "lng": 6.776929,
   "datei": "1797762336272.jpg"
+ },
+ {
+  "id": 1797762582939,
+  "titel": "Schloss Düsseldorf",
+  "jahr": "1872",
+  "text": "Was die Truppen der Hannoveraner 1758 und die der Franzosen 1794 nicht schafften, nämlich das Schloß am Burgplatz zu vernichten, brachte ein überhitzter Ofen fertig: in der Nacht vom 19. zum 20. März 1872 brannte das ganze Gebäude bis auf die Grundmauern nieder. Die Zeichnung von Th. Ecken-brecher aus der Leipziger Illustrierten Zeitung gibt die ganze Dramatik dieser Nacht wieder. Das Skelett, das hier im Vordergrund in Sicherheit gebracht wird, stammt aus der Studiensammlung der Kunstakademie, die im linken Flügel untergebracht war. Etwas Positives brachte dieser Brand doch: er führte im gleichen Jahr zur Gründung der städtischen Berufsfeuerwehr.",
+  "quelle": "",
+  "lat": 51.226871,
+  "lng": 6.77127,
+  "datei": "1797762582939.jpg"
  }
 ];
