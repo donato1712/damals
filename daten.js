@@ -128,5 +128,15 @@ window.FOTOS = [
   "lat": 51.225201,
   "lng": 6.769756,
   "datei": "1797762998274.jpg"
+ },
+ {
+  "id": 1797763223298,
+  "titel": "Burgplatz mit Schlossturm",
+  "jahr": "1908",
+  "text": "Postkarte, Albert Juch, 1908, Stadtmuseum Düsseldorf",
+  "quelle": "",
+  "lat": 51.226718,
+  "lng": 6.772211,
+  "datei": "1797763223298.jpg"
  }
 ];
