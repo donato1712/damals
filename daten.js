@@ -80,16 +80,6 @@ window.FOTOS = [
   "datei": "1797761191481.jpg"
  },
  {
-  "id": 1797761466408,
-  "titel": "IMG_2277",
-  "jahr": "",
-  "text": "",
-  "quelle": "",
-  "lat": 51.229729,
-  "lng": 6.776691,
-  "datei": "1797761466408.jpg"
- },
- {
   "id": 1797762336272,
   "titel": "Ratinger Tor",
   "jahr": "1910",
