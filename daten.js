@@ -218,5 +218,15 @@ window.FOTOS = [
   "lat": 51.241541,
   "lng": 6.785681,
   "datei": "1797890197155.jpg"
+ },
+ {
+  "id": 1797890648835,
+  "titel": "Pfarrkirche Heilig Geist",
+  "jahr": "",
+  "text": "Architekt Josef Kleesattel entwarf auch die vierte katholische Kirche von Derendorf. Die Pfarrkirche Heilig Geist bot 400 Gläubigen Platz und wurde am 7. Dezember 1911 geweiht; die feierliche Konsekrierung fand erst zwei Jahre später statt.",
+  "quelle": "Nolden, Düsseldorf-Derendorf",
+  "lat": 51.238534,
+  "lng": 6.789258,
+  "datei": "1797890648835.jpg"
  }
 ];
