@@ -178,5 +178,15 @@ window.FOTOS = [
   "lat": 51.242518,
   "lng": 6.784093,
   "datei": "1797888977405.jpg"
+ },
+ {
+  "id": 1797889502424,
+  "titel": "Rochuskirche",
+  "jahr": "",
+  "text": "Die zwischen 1894 und 1897 nach Entwürfen des Architekten Josef Kleesattel erbaute Rochuskirche in Pempelfort war das größte katholische Gotteshaus in ganz Düsseldorf. Kleesartel war zwanzig Jahre lang Direktor der Kunstgewerbeschule.",
+  "quelle": "Nolden, Düsseldorf-Derendorf",
+  "lat": 51.233036,
+  "lng": 6.788496,
+  "datei": "1797889502424.jpg"
  }
 ];
