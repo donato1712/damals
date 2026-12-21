@@ -188,5 +188,15 @@ window.FOTOS = [
   "lat": 51.233036,
   "lng": 6.788496,
   "datei": "1797889502424.jpg"
+ },
+ {
+  "id": 1797889704233,
+  "titel": "Münsterbad",
+  "jahr": "1930",
+  "text": "Ab 1902 konnten die Derendorfer das ganze Jahr über schwimmen gehen. Das Münsterbad an der Münsterstraße wurde am 9. April der Offentlichkeit übergeben. Diese Aufnahme ent stand 1930.",
+  "quelle": "Nolden, Düsseldorf-Derendorf",
+  "lat": 51.240907,
+  "lng": 6.783444,
+  "datei": "1797889704233.jpg"
  }
 ];
