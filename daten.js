@@ -238,5 +238,15 @@ window.FOTOS = [
   "lat": 51.241673,
   "lng": 6.783115,
   "datei": "1797890771576.jpg"
+ },
+ {
+  "id": 1797891160622,
+  "titel": "Kreuzkirche",
+  "jahr": "",
+  "text": "Wo das Collenbachsche Gut stand, baute man 1899 den Predigtsaal der Evangelischen Gemeinde. Am 21. September 1910 wurde nebenan die Kreuzkirche, erbaut von dem Architekten Karl Wilhelm Schleicher, eingeweiht. Ihren Namen erhielt sie wegen ihres Grundrisses, der ein gleicharmiges Kreuz bildet.",
+  "quelle": "Nolden, Düsseldorf-Derendorf",
+  "lat": 51.241354,
+  "lng": 6.781948,
+  "datei": "1797891160622.jpg"
  }
 ];
