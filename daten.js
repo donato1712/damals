@@ -168,5 +168,15 @@ window.FOTOS = [
   "lat": 51.23292,
   "lng": 6.787739,
   "datei": "1797888686249.jpg"
+ },
+ {
+  "id": 1797888977405,
+  "titel": "Jülicher Straße mit Dreifaltigkeitskirche",
+  "jahr": "",
+  "text": "Die alte Dreifaltigkeitskirche war ab etwa 1885 zu klein - und auch baufällig - geworden. 1889 beschloß man einen Neubau ; mit der Realisierung wurde der Architekt Caspar Clemens Pickel beauftragt. 1892 wurde die Kirche eingeweiht. So präsentierte sie sich von der Jülicher Straße aus.",
+  "quelle": "Nolden, Düsseldorf-Derendorf",
+  "lat": 51.242518,
+  "lng": 6.784093,
+  "datei": "1797888977405.jpg"
  }
 ];
