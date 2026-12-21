@@ -158,5 +158,15 @@ window.FOTOS = [
   "lat": 51.226179,
   "lng": 6.764998,
   "datei": "1797764176879.jpg"
+ },
+ {
+  "id": 1797888686249,
+  "titel": "Prinz-Georg-Straße",
+  "jahr": "um 1900",
+  "text": "Als großzügige Allee präsentierte sich die Prinz-Georg-Straße um 1900. Rechts im Bild der Eingang zur Rochuskirche.",
+  "quelle": "Nolden, Düsseldorf-Derendorf",
+  "lat": 51.23292,
+  "lng": 6.787739,
+  "datei": "1797888686249.jpg"
  }
 ];
