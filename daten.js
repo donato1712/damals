@@ -208,5 +208,15 @@ window.FOTOS = [
   "lat": 51.246085,
   "lng": 6.779079,
   "datei": "1797889991335.jpg"
+ },
+ {
+  "id": 1797890197155,
+  "titel": "Oberrealschule Derendorf",
+  "jahr": "1908",
+  "text": "In Derendorfs erster „Städtischer Oberrealschule\" an der Scharnhorststraße läutete die Glocke erstmals am 25. April 1908 zum Unterricht. Mehr oder weniger erwartungs- und/oder angstvoll: Die Pennäler der ersten Stunde.",
+  "quelle": "Nolden, Düsseldorf-Derendorf",
+  "lat": 51.241541,
+  "lng": 6.785681,
+  "datei": "1797890197155.jpg"
  }
 ];
