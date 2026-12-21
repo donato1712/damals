@@ -198,5 +198,15 @@ window.FOTOS = [
   "lat": 51.240907,
   "lng": 6.783444,
   "datei": "1797889704233.jpg"
+ },
+ {
+  "id": 1797889991335,
+  "titel": "Herz-Jesu-Kirche",
+  "jahr": "",
+  "text": "Die dritte katholische Kirche in Derendorf, die Herz-Jesu-Kirche, wurde 1905 in der Roßstraße erbaut, wiederum nach Plänen des Architekten Josef Kleesattel.\nDer Stadtteil hatte sich weit nach Norden ausgedehnt, so daß vielen Katholiken der Weg zur Dreifaltigkeitskirche zu weit geworden war.",
+  "quelle": "Nolden, Düsseldorf-Derendorf",
+  "lat": 51.246085,
+  "lng": 6.779079,
+  "datei": "1797889991335.jpg"
  }
 ];
