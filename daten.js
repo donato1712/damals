@@ -228,5 +228,15 @@ window.FOTOS = [
   "lat": 51.238534,
   "lng": 6.789258,
   "datei": "1797890648835.jpg"
+ },
+ {
+  "id": 1797890771576,
+  "titel": "Hauptfeuerwache",
+  "jahr": "",
+  "text": "1911 bekam auch Derendorf seine eigene Feuerwehr. Die Hauptfeuerwache an der Münsterstraße wurde am 6. Dezember fertiggestellt. Insgesamt waren in jenen Jahren 178 Feuerwehrleute mit der Brandbekämpfung in Düsseldorf beschäftigt.",
+  "quelle": "Nolden, Düsseldorf-Derendorf",
+  "lat": 51.241673,
+  "lng": 6.783115,
+  "datei": "1797890771576.jpg"
  }
 ];
