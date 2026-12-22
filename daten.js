@@ -258,5 +258,15 @@ window.FOTOS = [
   "lat": 51.233752,
   "lng": 6.785131,
   "datei": "1797973344923.jpg"
+ },
+ {
+  "id": 1797973829208,
+  "titel": "Schloß Jägerhof",
+  "jahr": "",
+  "text": "Im Jahre 1910 wurden die beiden Seitenflügel von Schloß Jägerhof abgerissen. Dazu bemerkte der Maler und Schriftsteller Adolf Uzarski: „Der Jägerhof, ein hübsches, altes Barockschlößchen mit einem modernen Gitter. Früher sah es noch besser aus, als das Gitter noch nicht da war und die Seitenflügel noch standen. Leider hat man ... diese beiden Seitenflügel - wie bei allem, was in Düsseldorf Flügel hat - abgerissen.\"",
+  "quelle": "Nolden, Düsseldorf-Derendorf",
+  "lat": 51.23069,
+  "lng": 6.787466,
+  "datei": "1797973829208.jpg"
  }
 ];
