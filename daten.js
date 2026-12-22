@@ -310,16 +310,6 @@ window.FOTOS = [
   "datei": "1797974836374.jpg"
  },
  {
-  "id": 1797975130698,
-  "titel": "IMG_2339",
-  "jahr": "",
-  "text": "",
-  "quelle": "",
-  "lat": null,
-  "lng": null,
-  "datei": "1797975130698.jpg"
- },
- {
   "id": 1797975153272,
   "titel": "Kreuzkirche",
   "jahr": "",
