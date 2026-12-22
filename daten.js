@@ -278,5 +278,15 @@ window.FOTOS = [
   "lat": 51.243134,
   "lng": 6.785055,
   "datei": "1797973947696.jpg"
+ },
+ {
+  "id": 1797974285668,
+  "titel": "Hofbrunnen Essener Straße",
+  "jahr": "",
+  "text": "Wer spritzt wen zuerst naß - oder lieber doch nicht? Wer weiß, wievielen Müttern der Hofbrunnen in der Wohnanlage Essener Straße zu Schimpftiraden Veranlassung gab.",
+  "quelle": "Nolden, Düsseldorf-Derendorf",
+  "lat": 51.243686,
+  "lng": 6.784903,
+  "datei": "1797974285668.jpg"
  }
 ];
