@@ -268,5 +268,15 @@ window.FOTOS = [
   "lat": 51.23069,
   "lng": 6.787466,
   "datei": "1797973829208.jpg"
+ },
+ {
+  "id": 1797973947696,
+  "titel": "Essener Straße",
+  "jahr": "",
+  "text": "Wie eine Festung innerhalb der Stadt wirkt der Häuserkomplex an der Essener Straße, die nach Osten und Westen durch Torbögen betreten werden muß. Hier hat die Stadt 1912/13 Kleinwohnungen für Familien errichtet. Auf der rechten Straßenseite, vom Torbogen verdeckt, liegt die Volksschule an der Essener Straße. Sie wurde 1906 eröffnet.",
+  "quelle": "Nolden, Düsseldorf-Derendorf",
+  "lat": 51.243134,
+  "lng": 6.785055,
+  "datei": "1797973947696.jpg"
  }
 ];
