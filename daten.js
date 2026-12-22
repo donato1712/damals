@@ -298,5 +298,15 @@ window.FOTOS = [
   "lat": 51.244471,
   "lng": 6.780413,
   "datei": "1797974443051.jpg"
+ },
+ {
+  "id": 1797974836374,
+  "titel": "Tannenstraße",
+  "jahr": "",
+  "text": "Zwischen 1893 und 1898 wurde an der Tannenstraße die Kaserne für das Niederrheinische Füsilier-Regiment Nr. 39 gebaut. Als die Soldaten 1866 nach Düsseldorf kamen, wurden sie zunächst in Kasernen an der Königsallee untergebracht. Vier Jahre später mußten sie in den Krieg gegen Frankreich ziehen; Höhepunkt dieser Schlacht war der Kampf um die Spicherer Höhen in Lothringen. Daran erinnern Spichernstraße und Spichernplatz.",
+  "quelle": "Nolden, Düsseldorf-Derendorf",
+  "lat": 51.251104,
+  "lng": 6.780264,
+  "datei": "1797974836374.jpg"
  }
 ];
