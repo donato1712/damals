@@ -318,5 +318,15 @@ window.FOTOS = [
   "lat": 51.242304,
   "lng": 6.782056,
   "datei": "1797975153272.jpg"
+ },
+ {
+  "id": 1797975456267,
+  "titel": "Schloß Jägerhof",
+  "jahr": "1918",
+  "text": "Schloß Jägerhof, 1918: Ein Bild der Idylle am Vorabend der Novemberrevolution, die das Kaiserreich stürzte und zur Errichtung der Weimarer Republik führte. Links im Bild ist der ehemalige Marstall; darüber ragt der Turm der Rochuskirche.",
+  "quelle": "Nolden, Düsseldorf-Derendorf",
+  "lat": 51.230636,
+  "lng": 6.787519,
+  "datei": "1797975456267.jpg"
  }
 ];
