@@ -288,5 +288,15 @@ window.FOTOS = [
   "lat": 51.243686,
   "lng": 6.784903,
   "datei": "1797974285668.jpg"
+ },
+ {
+  "id": 1797974443051,
+  "titel": "Roßstraße",
+  "jahr": "1914",
+  "text": "Die letzten Tage des Friedens: Vor dem Haus Roßstraße 43, in dem links das Friseurgeschäft Jean Sünder und rechts die Kolonialwarenhandlung Max Slupinski ihre Dienste anboten, haben die Hausbewohner sich 1914 zum Gruppenbild aufgestellt.",
+  "quelle": "Nolden, Düsseldorf-Derendorf",
+  "lat": 51.244471,
+  "lng": 6.780413,
+  "datei": "1797974443051.jpg"
  }
 ];
