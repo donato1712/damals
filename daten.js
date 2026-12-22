@@ -328,5 +328,15 @@ window.FOTOS = [
   "lat": 51.230636,
   "lng": 6.787519,
   "datei": "1797975456267.jpg"
+ },
+ {
+  "id": 1797975681717,
+  "titel": "Buschermühle",
+  "jahr": "um 1922",
+  "text": "Krieg und Revolution scheinen an diesem Teil von Derendorf spurlos vorübergegangen zu sein:\nDie Buschermühle, um 1922. Im Hintergrund ragt der Schornstein der Firma Rheinmetall in den Himmel.",
+  "quelle": "Nolden, Düsseldorf-Derendorf",
+  "lat": 51.2453,
+  "lng": 6.796038,
+  "datei": "1797975681717.jpg"
  }
 ];
