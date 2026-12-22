@@ -248,5 +248,15 @@ window.FOTOS = [
   "lat": 51.241354,
   "lng": 6.781948,
   "datei": "1797891160622.jpg"
+ },
+ {
+  "id": 1797973344923,
+  "titel": "Rosenstraße 62",
+  "jahr": "1910",
+  "text": "Als die „Supermärkte\" noch Kolonialwarenhandlung hießen: Wenigstens drei der vier Kinder im Haus Rosenstraße 62 nehmen den Mann mit der Kamera wahr, der 1910 auf Motivsuche ist. Dem Jüngsten dagegen ist es egal, daß er für die Ewigkeit festgehalten wird.",
+  "quelle": "Nolden, Düsseldorf-Derendorf",
+  "lat": 51.233752,
+  "lng": 6.785131,
+  "datei": "1797973344923.jpg"
  }
 ];
