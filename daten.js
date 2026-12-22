@@ -308,5 +308,25 @@ window.FOTOS = [
   "lat": 51.251104,
   "lng": 6.780264,
   "datei": "1797974836374.jpg"
+ },
+ {
+  "id": 1797975130698,
+  "titel": "IMG_2339",
+  "jahr": "",
+  "text": "",
+  "quelle": "",
+  "lat": null,
+  "lng": null,
+  "datei": "1797975130698.jpg"
+ },
+ {
+  "id": 1797975153272,
+  "titel": "Kreuzkirche",
+  "jahr": "",
+  "text": "Einsatz vor der Kreuzkirche: Ochsengespanne sorgen für Sauberkeit in Derendorf.",
+  "quelle": "Nolden, Düsseldorf-Derendorf",
+  "lat": 51.242304,
+  "lng": 6.782056,
+  "datei": "1797975153272.jpg"
  }
 ];
