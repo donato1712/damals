@@ -165,8 +165,8 @@ window.FOTOS = [
   "jahr": "um 1900",
   "text": "Als großzügige Allee präsentierte sich die Prinz-Georg-Straße um 1900. Rechts im Bild der Eingang zur Rochuskirche.",
   "quelle": "Nolden, Düsseldorf-Derendorf",
-  "lat": 51.23292,
-  "lng": 6.787739,
+  "lat": 51.218049,
+  "lng": 6.782026,
   "datei": "1797888686249.jpg"
  },
  {
@@ -225,8 +225,8 @@ window.FOTOS = [
   "jahr": "",
   "text": "Architekt Josef Kleesattel entwarf auch die vierte katholische Kirche von Derendorf. Die Pfarrkirche Heilig Geist bot 400 Gläubigen Platz und wurde am 7. Dezember 1911 geweiht; die feierliche Konsekrierung fand erst zwei Jahre später statt.",
   "quelle": "Nolden, Düsseldorf-Derendorf",
-  "lat": 51.238534,
-  "lng": 6.789258,
+  "lat": 51.238659,
+  "lng": 6.788939,
   "datei": "1797890648835.jpg"
  },
  {
