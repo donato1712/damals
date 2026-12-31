@@ -338,5 +338,15 @@ window.FOTOS = [
   "lat": 51.2453,
   "lng": 6.796038,
   "datei": "1797975681717.jpg"
+ },
+ {
+  "id": 1798728933762,
+  "titel": "stehlampe",
+  "jahr": "1000",
+  "text": "test",
+  "quelle": "",
+  "lat": 51.243601,
+  "lng": 6.795744,
+  "datei": "1798728933762.jpg"
  }
 ];
