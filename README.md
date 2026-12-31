@@ -4,14 +4,6 @@ Eine browserbasierte Karte mit historischen Fotos und Infos zu Orten in Düsseld
  
 Die Seite läuft komplett auf **GitHub Pages**, es ist kein eigener Server und keine App nötig.
  
-## Dateien
- 
-| Datei | Zweck |
-|---|---|
-| `karte.html` | Die öffentliche Ansicht. Diese Adresse gibst du weiter. Sie kann nur anzeigen, nicht ändern. |
-| `daten.js` | Alle Einträge (Titel, Jahr, Text, Quelle, Koordinaten, Dateiname). Wird vom Admin automatisch geschrieben. |
-| `fotos/` | Alle hochgeladenen Fotos (JPG, max. 1600 px). Wird vom Admin automatisch gepflegt. |
- 
 ## Adressen
  
 - Zum Teilen: `https://DEINNAME.github.io/duesseldorf-damals/karte.html`
@@ -24,28 +16,6 @@ Die Seite läuft komplett auf **GitHub Pages**, es ist kein eigener Server und k
 - Ein Tipp auf den Pin öffnet die Detailansicht. Ein Tipp auf das Foto zeigt es im Vollbild.
 - Der Button "Liste" zeigt alle Einträge, "Standort" zeigt deine Position als blauen Punkt.
 - Die Seite liest beim Öffnen `daten.js` und die Bilder aus `fotos/`.
- 
-
-## Datenformat (`daten.js`)
- 
-```js
-window.FOTOS = [
- {
-  "id": 1734567890123,
-  "titel": "Rathaus am Marktplatz",
-  "jahr": "ca. 1905",
-  "text": "Das Rathaus mit dem Reiterstandbild.",
-  "quelle": "Stadtarchiv Düsseldorf",
-  "lat": 51.2257,
-  "lng": 6.7727,
-  "datei": "1734567890123.jpg"
- }
-];
-```
- 
-- `lat` und `lng` sind Zahlen mit Punkt als Dezimaltrenner. Ohne Koordinaten erscheint kein Pin.
-- `datei` ist der Dateiname im Ordner `fotos/`. Ein leerer Wert (`""`) bedeutet Info-Punkt ohne Foto.
-- Die Datei wird vom Admin geschrieben. Wenn du sie von Hand änderst, trage Änderungen auch im Admin nach, sonst werden sie beim nächsten Veröffentlichen überschrieben.
  
 
 ## Fehlersuche
